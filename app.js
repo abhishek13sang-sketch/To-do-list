@@ -1,6 +1,10 @@
-// redirect the page to the login or register as the page reloaded
+window.onload = function () {
+    let currentUser = localStorage.getItem("currentUser");
 
-// document.location.href = "register.html";
+    if (!currentUser) {
+        window.location.href = "register.html";
+    }
+};
 
 // First of all : we will have to access the html elements in the js file 
 let input = document.querySelector("#input");
