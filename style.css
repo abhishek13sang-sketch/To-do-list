@@ -1,0 +1,227 @@
+/* 🔹 RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+/* 🌈 BODY */
+body {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    color: #222;
+    transition: 0.3s ease;
+}
+
+/* 🌙 DARK MODE */
+body.dark {
+    background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+    color: #fff;
+}
+
+/* 🔷 NAVBAR */
+.navbar {
+    width: 100%;
+    height: 65px;
+    padding: 0 30px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    backdrop-filter: blur(12px);
+    background: rgba(255, 255, 255, 0.2);
+    border-bottom: 1px solid rgba(255,255,255,0.2);
+}
+
+body.dark .navbar {
+    background: rgba(0,0,0,0.3);
+}
+
+.nav-left h2 {
+    color: white;
+    font-weight: 600;
+}
+
+/* RIGHT SIDE */
+.nav-right {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+/* 🔘 LOGIN BUTTON */
+.logout-btn {
+    padding: 7px 16px;
+    border-radius: 20px;
+    border: none;
+    background: linear-gradient(45deg, #ff7eb3, #ff758c);
+    color: white;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.logout-btn:hover {
+    transform: scale(1.05);
+}
+
+/* 👤 PROFILE AVATAR */
+.profile-avatar {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background: linear-gradient(45deg, #43cea2, #185a9d);
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    color: white;
+    font-weight: 600;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+    cursor: pointer;
+}
+
+/* 🌗 MODE BUTTON */
+#mode {
+    position: fixed;
+    top: 85px;
+    right: 25px;
+
+    border: none;
+    border-radius: 50%;
+    padding: 12px;
+    font-size: 18px;
+    cursor: pointer;
+
+    background: white;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+    transition: 0.3s;
+}
+
+#mode:hover {
+    transform: rotate(20deg) scale(1.1);
+}
+
+/* 📦 MAIN CONTAINER */
+.maincontainer {
+    width: 90%;
+    max-width: 650px;
+
+    margin-top: 80px;   /* navbar ke neeche gap */
+    padding: 30px;
+
+    border-radius: 18px;
+
+    backdrop-filter: blur(20px);
+    background: rgba(255,255,255,0.2);
+    box-shadow: 0 10px 40px rgba(0,0,0,0.25);
+
+    transition: 0.3s;
+}
+
+#text:hover {
+    cursor: pointer;
+}
+
+body.dark .maincontainer {
+    background: rgba(0,0,0,0.3);
+}
+
+/* 📝 TITLE */
+.maincontainer h1 {
+    text-align: center;
+    color: white;
+    margin-bottom: 25px;
+}
+
+/* 🧾 INPUT */
+.input-section {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+#input {
+    flex: 1;
+    padding: 12px;
+    border-radius: 10px;
+    border: none;
+    outline: none;
+}
+
+#add_btn {
+    padding: 12px 18px;
+    border-radius: 10px;
+    border: none;
+
+    background: linear-gradient(45deg, #00c6ff, #0072ff);
+    color: white;
+
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#add_btn:hover {
+    transform: scale(1.05);
+}
+
+/* 🔍 FILTER */
+#filter {
+    display: flex;
+    justify-content: space-around;
+    margin-bottom: 20px;
+    color: white;
+}
+
+#filter span {
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+#filter span:hover {
+    transform: scale(1.1);
+}
+
+/* 📋 LIST */
+#list_container {
+    list-style: none;
+}
+
+#list_container li {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    padding: 12px;
+    border-radius: 10px;
+    margin-bottom: 10px;
+
+    background: rgba(255,255,255,0.3);
+    backdrop-filter: blur(10px);
+
+    transition: 0.3s;
+}
+
+#list_container li:hover {
+    transform: translateX(5px);
+}
+
+/* ❌ DELETE */
+#del_btn {
+    color: #ff4d4d;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+/* ✅ CHECKBOX */
+input[type="checkbox"] {
+    transform: scale(1.3);
+    cursor: pointer;
+}

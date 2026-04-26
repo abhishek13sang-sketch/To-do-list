@@ -1,0 +1,95 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Inter", sans-serif;
+}
+
+body {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #f3f4f6;
+}
+
+.form {
+    width: 340px;
+    padding: 32px;
+
+    background-color: #ffffff;
+    border-radius: 10px;
+    border: 1px solid #e5e7eb;
+
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+.form div > div {
+    font-size: 13px;
+    color: #374151;
+    margin-bottom: 4px;
+}
+
+.username,
+.password {
+    display: flex;
+    flex-direction: column;
+}
+
+.form input {
+    padding: 10px 12px;
+    border-radius: 6px;
+    border: 1px solid #d1d5db;
+    font-size: 14px;
+    background-color: #ffffff;
+    transition: border 0.2s ease;
+}
+
+.form input:focus {
+    border-color: #2563eb;
+    outline: none;
+}
+
+.sign_up {
+    margin-top: 10px;
+    padding: 11px;
+
+    text-align: center;
+    border-radius: 6px;
+
+    background-color: #2563eb;
+    color: #ffffff;
+
+    font-size: 14px;
+    font-weight: 500;
+    cursor: pointer;
+
+    transition: background-color 0.2s ease;
+}
+
+.sign_up:hover {
+    background-color: #1d4ed8;
+}
+.login {
+    text-align: center;
+    font-size: xx-large;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+.previous {
+    position: absolute;
+    top: 5px;
+    left: 5px;
+    padding: 2px 5px;
+    margin: 10px;
+    color: white;
+    background-color: #4478e8;
+    border-color: #2563eb;
+    border-radius: 5px;
+}
+.previous:hover {
+    cursor: pointer;
+    scale: 1.15;
+}
